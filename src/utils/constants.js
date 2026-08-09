@@ -79,5 +79,14 @@ export const projects=[
     technologes:["Html","Css","JavaScript"],
     gitLink:"https://github.com/Saitejakommoju9/restaurant-menu",
     demoLink:"https://saitejakommoju9.github.io/restaurant-menu/",
+  },
+  {
+    name:"NetflixGpt",
+    img:"https://res.cloudinary.com/djult2tup/image/upload/v1786265390/Screenshot_2026-08-09_141816_axscna.png",
+    description:"Built NetflixGpt a netflix like ui integrated AI for movie searching. Added favourites feature.",
+    technologes:["React","Tailwind Css","Redux","Firebase"],
+    gitLink:"https://github.com/Saitejakommoju9/restaurant-menu",
+    demoLink:"https://netflix-gpt-phi-green.vercel.app/",
+
   }
 ]
