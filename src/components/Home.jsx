@@ -37,6 +37,7 @@ function Home(){
                             <circle cx="4" cy="4" r="2"></circle>
                             </svg>
                         </a>
+                        <Link to={"https://drive.google.com/file/d/1lJqojfJg3GtM1TXlAM7Z70_dpBRpmmpZ/view?usp=sharing"}><button className="bg-black cursor-pointer text-white rounded-lg p-3 mx-4 -my-1">Resume</button></Link>
                     </div>
                 </div>
             <div className="w-full lg:w-1/2 my-20 flex justify-center lg:justify-end lg:mx-25 ">

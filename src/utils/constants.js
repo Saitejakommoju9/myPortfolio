@@ -83,7 +83,7 @@ export const projects=[
   {
     name:"NetflixGpt",
     img:"https://res.cloudinary.com/djult2tup/image/upload/v1786265390/Screenshot_2026-08-09_141816_axscna.png",
-    description:"Built NetflixGpt a netflix like ui integrated AI for movie searching. Added favourites feature.",
+    description:"Developed a Netflix-inspired movie discovery platform using React.js and Tailwind CSS to deliver a responsive and interactive user experience. Integrated the TMDB API to dynamically fetch movie details, ratings, and trailers. Implemented Redux Toolkit for efficient centralized state management across the application. Integrated Firebase Authentication to enable secure user registration and login. Integrated the DeepSeek API to generate AI-powered personalized movie recommendations.",
     technologes:["React","Tailwind Css","Redux","Firebase"],
     gitLink:"https://github.com/Saitejakommoju9/restaurant-menu",
     demoLink:"https://netflix-gpt-phi-green.vercel.app/",
